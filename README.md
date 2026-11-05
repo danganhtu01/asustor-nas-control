@@ -424,6 +424,9 @@ The sync **will not run unless `M365_DEST_ROOT` is a mounted filesystem**. An
 unmounted array is an ordinary directory on the OS disk, and a tenant mirror would
 fill it.
 
+The shared backup functions are in [`scripts/m365-backup-lib`](scripts/m365-backup-lib), and an example
+configuration is in [`scripts/m365-backup.conf.example`](scripts/m365-backup.conf.example).
+
 Full setup, limitations and restore procedure: [`docs/m365-backup.md`](docs/m365-backup.md).
 
 
